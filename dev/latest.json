@@ -1,11 +1,11 @@
 {
-  "version": "2.25.1",
-  "notes": "PlanProof 2.25.1 — behind-the-scenes update, nothing new to learn\n\n- Nothing changes in how you check a drawing set. The coded note check, equipment tags, scale + title block and spell check work exactly as they did in 2.25.0.\n- Updates now finish installing on their own. The \"Error opening file for writing\" box with a Retry button, which some of you may have seen while PlanProof updated itself, should no longer appear.\n- If an update ever fails to install, the message now says what went wrong and what to do.\n- The line PlanProof adds to its usage log at start-up now also records whether it could reach its update location. Nothing about your drawings is recorded.\n\nAs always: flagged for review, not a certification.",
-  "pub_date": "2026-10-10T23:47:06Z",
+  "version": "2.26.0",
+  "notes": "PlanProof 2.26.0 — new check: Sheet index + references\n\n- New free check on New check: Sheet index + references. It compares the drawing index with the sheets in the PDF, and each section or detail callout with the view it points at.\n- It is on for Mechanical, Electrical, Structural and Technology sets. On Civil sets its card is locked until it has been tested on Civil drawings.\n- It reads round Korda-template callout bubbles. What it could not read is listed at the bottom of the new Sheets tab: \"Could not check\" and \"Not read\" mean the check did NOT look at those references, so check them by eye.\n- Findings sit on a new Sheets tab with Accept and Dismiss, and export to the workbook and the marked PDF (olive boxes). The User guide has a new page, 4.6.\n\nAs always: flagged for review, not a certification.",
+  "pub_date": "2026-12-29T02:48:58Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMFpXeVl0bHE5RTB2dU15WDU2L3QxNFhsYWdabjJxWTRDaFJMWHNXZEpHZTBqYjFDWGVBTjFka25NdGhuMEQ3RlNseHUzUGNNT043clZOMy9URDJzL1ZyeW9tWFhFcUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNjc1NTU3CWZpbGU6UGxhblByb29mXzIuMjUuMV94NjQtc2V0dXAuZXhlCnVnTFBPK2drUkhGU2x0ZFNLT1hhc0NJSWxwd0gwbWlTaWZta1Z2WXMzb1FPUTRTNHFzMlBZaWZXQURhaCtQZGVMZzdtMC9ZMHJ6UE1jeDBPRVRzaUNBPT0K",
-      "url": "https://api.github.com/repos/TakeoffWorks/planproof-releases/releases/assets/629278355"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMFpXeVl0bHE5RTlVN1pkTDJEYzdTdDJoblpLWEQvT2JMSGRyN0xhcHQ5cTF1cExmRTI5ZmpaV2xOa0FKSTZEZEsvSHdOUXppMW1iTmJJSUgyYlYyWDFseXZJcVlSUGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA4NjY2CWZpbGU6UGxhblByb29mXzIuMjYuMF94NjQtc2V0dXAuZXhlCmNpR3FsZjRvbThNRmZTSmFkeHNnaTA0VVd4c1pCMHZEVFB2cVA0TkkrZ1VLR1ZYTTFHYjFLdUo2czE4OHBZMU9tMjN2eVUzOGsxQVdNdHV1S0J0RkNBPT0K",
+      "url": "https://api.github.com/repos/TakeoffWorks/planproof-releases/releases/assets/962357249"
     }
   }
 }
